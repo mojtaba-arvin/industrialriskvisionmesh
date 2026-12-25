@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# IndustrialRiskVisionMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Industrial process-safety vision intelligence that analyzes authorized visual evidence to identify unsafe conditions and hazards, generate explainable alerts, and support risk prevention with human review.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Process-industry facilities may need to identify unsafe conditions and potential hazards across complex operating environments. Visual evidence can help safety teams notice conditions that warrant investigation, but an alert is only an indication that requires context, verification, and accountable human review.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+IndustrialRiskVisionMesh is an exploratory product concept for organizing visual evidence, relating it to industrial hazard context, and supporting explainable safety-review workflows.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Visual evidence analysis:** analyze authorized visual evidence for potential unsafe conditions and process-industry hazards.
+- **Industrial hazard context:** relate candidate detections to relevant facility, process, and safety context.
+- **Explainable alerts:** show the evidence and reasons that caused an alert, along with uncertainty and limitations.
+- **Risk-review workflows:** help safety teams investigate, qualify, and document potential hazards.
+- **Evidence traceability:** preserve relevant source, time, context, and review status.
+- **Human safety review:** support HSE professionals and accountable operators without replacing their judgment or established procedures.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that the capabilities are implemented or that detection accuracy, incident reduction, or safety outcomes have been validated.
+
+## Product boundaries still to validate
+
+The concept focuses on process-industry safety intelligence using visual evidence. It is not described as a complete EHS suite, generic workplace camera-monitoring product, or autonomous safety-enforcement system.
+
+A visual alert is not a confirmed incident or proof that a person violated a rule. False positives, false negatives, occlusion, camera coverage, changing facility conditions, and incomplete context can affect results. Alerts require human verification and must not replace emergency procedures, HSE professionals, or established safety controls.
+
+Worker privacy, camera governance, purpose limitation, notice, access, retention, and audit requirements require direct validation with customers and affected people.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No camera infrastructure, model, provider, data model, integration, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not IndustrialRiskVisionMesh product functionality.
 
 ## Why this exists
 
